@@ -3,80 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101010">
-<meta name="description" content="齐羚童的求职作品集，收录赛事内容策划、摄影、视频和 AI 应用探索。">
+<meta name="theme-color" content="#0e0e0e">
+<meta name="description" content="齐羚童的求职作品集，收录视频创作、摄影创作、赛事内容策划和 AI 应用探索。">
 <title>齐羚童个人作品集</title>
-<link rel="stylesheet" href="./style.css?v=local-docs">
-<script src="./works.js?v=local-docs" defer></script>
-<script src="./portfolio.js?v=local-docs" defer></script>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./media/web/poster-1-960.webp" fetchpriority="high">
+<link rel="stylesheet" href="./style.css?v=20261207c">
+<link rel="stylesheet" href="./vendor/photoswipe/photoswipe.css">
+<script src="./works.js?v=20261207c" defer></script>
+<script type="module" src="./portfolio.js?v=20261207c"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到作品</a>
-<header class="masthead wrap">
-  <a class="signature" href="#top">齐羚童 <span>QI LINGTONG</span></a>
-  <nav aria-label="作品分类">
-    <a href="#planning">内容策划</a><a href="#photography">摄影创作</a><a href="#video">视频制作</a><a href="#ai">AI探索</a>
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="signature" href="#top">齐羚童<span>QI LINGTONG</span></a>
+    <nav aria-label="作品分类">
+      <a href="#video">视频创作</a><a href="#photography">摄影创作</a><a href="#planning">内容策划</a><a href="#ai">AI 探索</a><a href="#contact">联系</a>
+    </nav>
+  </div>
 </header>
 <main id="main">
-  <section class="hero wrap" id="top" aria-label="自我介绍">
-    <div class="hero-frame">
-      <img src="./media/photo-01.jpg" alt="身穿红色球衣的队员站在球场边" fetchpriority="high">
-      <span class="photo-credit">齐羚童摄影</span>
-      <div class="hero-copy">
-        <h1>齐羚童个人作品集</h1>
-      </div>
-    </div>
+  <section class="hero wrap" id="top" aria-label="首页">
+    <p class="index">PORTFOLIO / SELECTED WORKS</p>
+    <h1>齐羚童<span>个人作品集</span></h1>
   </section>
-  <section class="selected wrap" aria-labelledby="featured-heading">
-    <h2 id="featured-heading">精选作品</h2>
-    <div class="chapter-grid">
-      <a class="chapter" href="#planning">
-        <div class="chapter-art chapter-text-art chapter-editorial" aria-hidden="true"><span>赛 事 选 题</span></div>
-        <div class="chapter-label"><strong>内容策划</strong><small>直播串联单与采访提纲</small></div>
-      </a>
-      <a class="chapter" href="#photography">
-        <div class="chapter-art"><img src="./media/photo-08.jpg" alt="" loading="lazy"></div>
-        <div class="chapter-label"><strong>摄影创作</strong><small>体育现场与日常影像</small></div>
-      </a>
-      <a class="chapter" href="#video">
-        <div class="chapter-art"><img src="./media/poster-1.jpg" alt="" loading="lazy"></div>
-        <div class="chapter-label"><strong>视频制作</strong><small>赛事转播、人物与短视频</small></div>
-      </a>
-      <a class="chapter" href="#ai">
-        <div class="chapter-art chapter-text-art chapter-ai" aria-hidden="true"><span>AI / 原型</span></div>
-        <div class="chapter-label"><strong>AI探索</strong><small>应用原型与实践记录</small></div>
-      </a>
-    </div>
-  </section>
+
   <div class="wrap">
-    <section id="planning" class="block" aria-labelledby="planning-heading">
-      <div class="heading"><p class="kicker">EDITORIAL</p><h2 id="planning-heading">内容策划</h2><p>在咪咕参与亚洲杯、欧洲杯和中超赛事内容策划。结合战术逻辑和观众兴趣，累计产出 100+ 个节目讨论话题，独立撰写 10+ 份直播串联单。</p></div>
-      <div id="planning-items" class="planning-list"></div>
+    <section id="video" class="block block-first" aria-labelledby="video-heading">
+      <header class="heading">
+        <p class="index">01 / MOTION</p>
+        <h2 id="video-heading">视频创作</h2>
+        <p>赛事转播、人物介绍和短视频作品。</p>
+      </header>
+      <div id="video-items" class="video-grid"></div>
     </section>
+
     <section id="photography" class="block" aria-labelledby="photography-heading">
-      <div class="heading"><p class="kicker">PHOTOGRAPHY</p><h2 id="photography-heading">摄影创作</h2><p>体育现场与日常观察。点击作品查看图片。</p></div>
-      <div class="filters" aria-label="摄影分类"><button type="button" data-filter="体育摄影" aria-pressed="true">体育摄影</button><button type="button" data-filter="非体育摄影" aria-pressed="false">非体育摄影</button></div>
-      <div id="photo-items" class="media-grid"></div>
+      <header class="heading">
+        <p class="index">02 / PHOTOGRAPHY</p>
+        <h2 id="photography-heading">摄影创作</h2>
+        <p>体育现场与日常观察。点击照片可全屏浏览，左右滑动切换。</p>
+      </header>
+      <div class="filters" role="group" aria-label="摄影分类">
+        <button type="button" data-filter="体育摄影" aria-pressed="true">体育摄影</button><button type="button" data-filter="非体育摄影" aria-pressed="false">非体育摄影</button>
+      </div>
+      <div id="photo-items" class="masonry"></div>
     </section>
-    <section id="video" class="block" aria-labelledby="video-heading">
-      <div class="heading"><p class="kicker">MOTION</p><h2 id="video-heading">视频制作</h2><p>赛事转播、人物介绍和短视频作品。</p></div>
-      <div id="video-items" class="media-grid"></div>
+
+    <section id="planning" class="block" aria-labelledby="planning-heading">
+      <header class="heading">
+        <p class="index">03 / EDITORIAL</p>
+        <h2 id="planning-heading">内容策划</h2>
+        <p>在咪咕参与亚洲杯、欧洲杯和中超赛事内容策划。结合战术逻辑和观众兴趣，累计产出 100+ 个节目讨论话题，独立撰写 10+ 份直播串联单。</p>
+      </header>
+      <ol id="planning-items" class="planning-list"></ol>
     </section>
+
     <section id="ai" class="block" aria-labelledby="ai-heading">
-      <div class="heading"><p class="kicker">PROTOTYPES</p><h2 id="ai-heading">AI探索</h2><p>从真实场景出发，记录原型做到了哪一步。</p></div>
+      <header class="heading">
+        <p class="index">04 / PROTOTYPES</p>
+        <h2 id="ai-heading">AI 探索</h2>
+        <p>从真实场景出发，记录原型做到了哪一步。点击工作台画面可全屏放大查看。</p>
+      </header>
       <div class="ai-grid">
-        <article><h3>Football AI Analyst</h3><p>教练要从整场比赛里手动剪出战术片段。我做了一个本地工作台，支持导入视频、人工标注、检索和导出片段，并拿真实比赛录像验证场景。自动识别仍停留在实验阶段。</p></article>
-        <article><h3>OfferPilot</h3><p>尝试让 AI 通过对话梳理应届生经历，再根据岗位要求生成简历初稿。初步探索集中在如何追问出可验证的细节，以及如何避免把信息理解错。</p></article>
+        <article class="ai-card">
+          <div class="ai-window">
+            <div class="ai-window-bar">
+              <span class="ai-window-title"><span class="ai-dots" aria-hidden="true"></span>教练工作台</span>
+              <div class="ai-tabs" role="group" aria-label="Football AI Analyst 界面切换">
+                <button type="button" data-ai-tab="0" aria-pressed="true">资料库检索</button>
+                <button type="button" data-ai-tab="1" aria-pressed="false">球场核实</button>
+              </div>
+            </div>
+            <div id="ai-gallery-football" class="ai-viewport">
+              <a class="ai-shot" href="./media/web/ai-football-1-2000.webp" data-pswp-width="846" data-pswp-height="853" data-slide="0">
+                <img src="./media/web/ai-football-1-1160.webp" width="846" height="853" alt="Football AI Analyst 教练工作台：战术视频资料库与自然语言标签检索界面" loading="lazy" decoding="async">
+              </a>
+              <a class="ai-shot" href="./media/web/ai-football-2-2000.webp" data-pswp-width="1920" data-pswp-height="1332" data-slide="1" hidden>
+                <img src="./media/web/ai-football-2-1160.webp" width="1160" height="805" alt="Football AI Analyst 教练工作台：结合 XbotGo 球场实拍画面的轨迹人工核实界面" loading="lazy" decoding="async">
+              </a>
+            </div>
+          </div>
+          <h3>Football AI Analyst</h3>
+          <p>教练要从整场比赛里手动剪出战术片段。我做了一个本地工作台，支持导入视频、人工标注、检索和导出片段，并拿真实比赛录像验证场景。自动识别仍停留在实验阶段。</p>
+        </article>
+
+        <article class="ai-card">
+          <div class="ai-window">
+            <div class="ai-window-bar">
+              <span class="ai-window-title"><span class="ai-dots" aria-hidden="true"></span>OfferPilot</span>
+              <span class="ai-window-tag">简历制作 · 对话访谈</span>
+            </div>
+            <div id="ai-gallery-offerpilot" class="ai-viewport">
+              <a class="ai-shot ai-shot-center" href="./media/web/ai-offerpilot-1-2000.webp?v=2" data-pswp-width="1018" data-pswp-height="691">
+                <img src="./media/web/ai-offerpilot-1-1160.webp?v=2" width="1018" height="691" alt="OfferPilot 工作台：通过自然对话梳理校园与实习经历的简历制作界面" loading="lazy" decoding="async">
+              </a>
+            </div>
+          </div>
+          <h3>OfferPilot</h3>
+          <p>尝试让 AI 通过对话梳理应届生经历，再根据岗位要求生成简历初稿。初步探索集中在如何追问出可验证的细节，以及如何避免把信息理解错。</p>
+        </article>
       </div>
     </section>
   </div>
 </main>
-<footer class="wrap"><span>齐羚童 · 作品集</span><a href="#top">返回顶部</a></footer>
+
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <p class="index">CONTACT</p>
+    <h2>联系方式</h2>
+    <dl class="contact-list">
+      <div><dt>邮箱</dt><dd><a href="mailto:2371194355@qq.com">2371194355@qq.com</a></dd></div>
+      <div><dt>微信</dt><dd><span id="wechat">13926227017</span><button type="button" class="copy" data-copy="13926227017" aria-describedby="wechat">复制</button></dd></div>
+      <div><dt>小红书</dt><dd><span id="xiaohongshu">588869439</span><button type="button" class="copy" data-copy="588869439" aria-describedby="xiaohongshu">复制</button></dd></div>
+    </dl>
+    <div class="footer-bar"><span>© 2026 齐羚童</span><a href="#top">返回顶部 ↑</a></div>
+  </div>
+</footer>
+
 <dialog id="viewer" aria-labelledby="viewer-title">
   <div class="viewer-head"><h2 id="viewer-title"></h2><form method="dialog"><button type="submit" aria-label="关闭预览">关闭</button></form></div>
   <div id="viewer-content"></div>
-  <p class="viewer-note"><a id="source" target="_blank" rel="noopener noreferrer">在 Google Drive 打开原件</a><span id="viewer-note"></span></p>
+  <p class="viewer-note"><a id="source" target="_blank" rel="noopener noreferrer">在 Google Drive 打开原件 ↗</a></p>
 </dialog>
 </body>
 </html>

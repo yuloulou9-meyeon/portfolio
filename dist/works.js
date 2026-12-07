@@ -697,6 +697,31 @@ window.portfolioWorks = {
           "Thank you for your time! We’re looking forward to more interaction with you in the future. We wish you all the best, and we will support you all the time!"
         ]
       }
+    },
+    {
+      "title": "足球战报.docx",
+      "id": "1S2e12DNn0fdpAxSwHM_rVVcGVEHapDGV",
+      "type": "赛事战报",
+      "preview": {
+        "kind": "document",
+        "paragraphs": [
+          "足球家 3:2 新生联队 · 迎新赛战报",
+          "比赛时间：2023-10-12",
+          "金秋十月，足球家迎来了一场精彩的迎新赛。",
+          "第一节",
+          "比赛的哨声刚刚响起，足球家队迅速展现出了他们的进攻决心，选择掌握比赛的控球权，逐渐推进。然而，新生联队毫不示弱，他们采取了强硬的身体对抗策略，试图阻挡足球家队的进攻。比赛进行到第5分钟，足球家队遭遇一次剧烈的犯规，导致一名球员受伤倒地，幸运的是伤势并不严重。新生联队在前10分钟逐渐夺得了比赛的控球权，对足球家队进行了围攻。尽管足球家队的防线表现坚固，但新生联队多次试图打破防线，球权一直掌握在他们手中。然而，比赛进行到第15分钟，足球家队的球员逐渐找到了状态，他们重新调整阵型，选择将控球权交还给对手，同时准备着适时的反击。第19分钟，足球家右边路队员一个潇洒的外脚背传球给到中锋，中锋顺势一领并拿身体挤开防守队员左脚推射入网，足球家1:0领先新生联队。这一进球重新让足球家队控制了比赛，他们在前场制造更多威胁，但新生联队的门将表现出色，扑出了一次威胁射门。第22分钟，足球家在前场反抢成功后给到中路20号队员，后者一脚石破天惊的远射攻破对手球门，足球家2:0领先新生联队。",
+          "第一节比赛结束，足球家队2:0领先新生联队。",
+          "第二节",
+          "第二节比赛开始，足球家队延续了他们的进攻策略，更加注重边路传中和中场协作。新生联队在被落后的情况下提高了防守强度，试图削弱足球家队的进攻。在第30分钟，足球家队中场球员通过一次出色的直塞传球，将前锋送入禁区，但对方门将扑出了单刀射门。足球家队的威胁进攻主要由边后卫的起球创造。双方在第二节中进行激烈的对抗，中场球权不断交替。",
+          "第40分钟，足球家中锋得球后左晃右扣，晃开防守队员，左脚逆足劲射攻破对手球网，足球家3:0领先新生联队。然而，新生联队表现坚决，尽管被落后两球，他们仍然努力寻找机会。第42分钟，新生联队右边中场一脚德布劳内式的直塞撕开对手防线，前锋得球后冷静扣过后卫，推射入网。新生联队扳回一球，足球家3：1新生联队。",
+          "第二节比赛结束，足球家队3:1领先新生联队。",
+          "第三节",
+          "第三节开始，双方进行了一些人员调整，新生联队迅速找到了进攻节奏。足球家队在比赛中加强了控球权的掌握，通过流畅的传球加快了中场传导的速率，寻找进攻机会。第70分钟，新生联队在前场抢断后，中锋在大禁区左侧连过三人，小角度爆射入网，在比赛的后段将比分扳为3:2。",
+          "尽管新生联队继续斗志昂扬，但足球家队坚守阵地，巧妙地控制比赛局势。最终，全场比赛结束，足球家队以3:2战胜了新生联队。",
+          "比赛总结",
+          "足球家队在这场比赛中展现出了适应能力和坚韧不拔的品质。他们能够找到适应对手风格的策略，采用较为直接的进攻方式，有效把握机会。然而，他们在一些后卫协调配合方面仍存在小疏漏，需要进一步改进，以提高整体表现。这场比赛的胜利为足球家队赢得了宝贵的经验，希望他们在未来的比赛中继续进步。这场比赛展现了足球的激烈竞争和精彩表现，为观众带来了一场难忘的比赛。"
+        ]
+      }
     }
   ],
   "photo": [
@@ -705,217 +730,403 @@ window.portfolioWorks = {
       "id": "148F12PvzobPNRCWhMFi8gZqaSh2v-9m9",
       "url": "https://drive.google.com/file/d/148F12PvzobPNRCWhMFi8gZqaSh2v-9m9/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-01.jpg"
+      "asset": "media/photo-01.jpg",
+      "thumb": "media/web/photo-01-720.webp",
+      "full": "media/web/photo-01-2000.webp",
+      "w": 1600,
+      "h": 965,
+      "tw": 720,
+      "th": 434
     },
     {
       "title": "2023-12-17 155937.jpg",
       "id": "1wu6MZLERE1XIkLE4PzHIUU4lZKCx0mVu",
       "url": "https://drive.google.com/file/d/1wu6MZLERE1XIkLE4PzHIUU4lZKCx0mVu/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-02.jpg"
+      "asset": "media/photo-02.jpg",
+      "thumb": "media/web/photo-02-720.webp",
+      "full": "media/web/photo-02-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "51697682646_.pic_hd.jpg",
       "id": "1J4Usc0ZoyDo8xmMoDWnJVIc5cu3gkip-",
       "url": "https://drive.google.com/file/d/1J4Usc0ZoyDo8xmMoDWnJVIc5cu3gkip-/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-03.jpg"
+      "asset": "media/photo-03.jpg",
+      "thumb": "media/web/photo-03-720.webp",
+      "full": "media/web/photo-03-2000.webp",
+      "w": 1600,
+      "h": 973,
+      "tw": 720,
+      "th": 438
     },
     {
       "title": "2023-12-17 160806.jpg",
       "id": "1CWgwy_GHdJ_3ypLeY6tVv4Vagy31vYc0",
       "url": "https://drive.google.com/file/d/1CWgwy_GHdJ_3ypLeY6tVv4Vagy31vYc0/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-04.jpg"
+      "asset": "media/photo-04.jpg",
+      "thumb": "media/web/photo-04-720.webp",
+      "full": "media/web/photo-04-2000.webp",
+      "w": 1600,
+      "h": 898,
+      "tw": 720,
+      "th": 404
     },
     {
       "title": "31697682644_.pic.jpg",
       "id": "1OXhttsXhYOQEnFZltCuem2YRRit8CQwt",
       "url": "https://drive.google.com/file/d/1OXhttsXhYOQEnFZltCuem2YRRit8CQwt/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-05.jpg"
+      "asset": "media/photo-05.jpg",
+      "thumb": "media/web/photo-05-720.webp",
+      "full": "media/web/photo-05-2000.webp",
+      "w": 1600,
+      "h": 978,
+      "tw": 720,
+      "th": 440
     },
     {
       "title": "2023-12-17 160022.jpg",
       "id": "1F4bqMYmgG7prE4R7Dqm1ZzAVAApe_YKn",
       "url": "https://drive.google.com/file/d/1F4bqMYmgG7prE4R7Dqm1ZzAVAApe_YKn/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-06.jpg"
+      "asset": "media/photo-06.jpg",
+      "thumb": "media/web/photo-06-720.webp",
+      "full": "media/web/photo-06-2000.webp",
+      "w": 1600,
+      "h": 1066,
+      "tw": 720,
+      "th": 480
     },
     {
       "title": "8aa690503nbec831f9ddb17e8815367d.JPG",
       "id": "1Xihy1a6-tsiVGFV9mXARqjXICBjKuQSv",
       "url": "https://drive.google.com/file/d/1Xihy1a6-tsiVGFV9mXARqjXICBjKuQSv/view?usp=drivesdk",
       "type": "体育摄影",
-      "asset": "media/photo-07.jpg"
+      "asset": "media/photo-07.jpg",
+      "thumb": "media/web/photo-07-720.webp",
+      "full": "media/web/photo-07-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "0921_2.jpg",
       "id": "1XBM2G3PyeFxVlDfEo6cs-A9KBeLqVxze",
       "url": "https://drive.google.com/file/d/1XBM2G3PyeFxVlDfEo6cs-A9KBeLqVxze/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-08.jpg"
+      "asset": "media/photo-08.jpg",
+      "thumb": "media/web/photo-08-720.webp",
+      "full": "media/web/photo-08-2000.webp",
+      "w": 1600,
+      "h": 685,
+      "tw": 720,
+      "th": 308
     },
     {
       "title": "IMG_9943.JPG",
       "id": "1hKF5jBsJlitQG1lFTaS2z27hToh_RJx6",
       "url": "https://drive.google.com/file/d/1hKF5jBsJlitQG1lFTaS2z27hToh_RJx6/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-09.jpg"
+      "asset": "media/photo-09.jpg",
+      "thumb": "media/web/photo-09-720.webp",
+      "full": "media/web/photo-09-2000.webp",
+      "w": 1600,
+      "h": 1067,
+      "tw": 720,
+      "th": 480
     },
     {
       "title": "IMG_0865.JPG",
       "id": "13qbW4-dLlcVLusarItjflXwUQmDgUpNV",
       "url": "https://drive.google.com/file/d/13qbW4-dLlcVLusarItjflXwUQmDgUpNV/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-10.jpg"
+      "asset": "media/photo-10.jpg",
+      "thumb": "media/web/photo-10-720.webp",
+      "full": "media/web/photo-10-2000.webp",
+      "w": 1600,
+      "h": 1067,
+      "tw": 720,
+      "th": 480
     },
     {
       "title": "IMG_1141.JPG",
       "id": "10V4w6qW0t0vAlN8iGKWtP5GJXdkufSQa",
       "url": "https://drive.google.com/file/d/10V4w6qW0t0vAlN8iGKWtP5GJXdkufSQa/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-11.jpg"
+      "asset": "media/photo-11.jpg",
+      "thumb": "media/web/photo-11-720.webp",
+      "full": "media/web/photo-11-2000.webp",
+      "w": 1600,
+      "h": 1067,
+      "tw": 720,
+      "th": 480
     },
     {
       "title": "IMG_1383.JPG",
       "id": "1PBUrflcxOUV6jh6DHq16rCX2jAk_MfhO",
       "url": "https://drive.google.com/file/d/1PBUrflcxOUV6jh6DHq16rCX2jAk_MfhO/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-12.jpg"
+      "asset": "media/photo-12.jpg",
+      "thumb": "media/web/photo-12-720.webp",
+      "full": "media/web/photo-12-2000.webp",
+      "w": 1600,
+      "h": 1067,
+      "tw": 720,
+      "th": 480
     },
     {
       "title": "IMG_1415.JPG",
       "id": "1pQU3n05V-Y5VUhw8f83_s5nrxPqH5xkQ",
       "url": "https://drive.google.com/file/d/1pQU3n05V-Y5VUhw8f83_s5nrxPqH5xkQ/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-13.jpg"
+      "asset": "media/photo-13.jpg",
+      "thumb": "media/web/photo-13-720.webp",
+      "full": "media/web/photo-13-2000.webp",
+      "w": 1600,
+      "h": 1199,
+      "tw": 720,
+      "th": 540
     },
     {
       "title": "000022.jpg",
       "id": "16-Ra7B14oWfnLys9PwDLoRB3CRKi46PO",
       "url": "https://drive.google.com/file/d/16-Ra7B14oWfnLys9PwDLoRB3CRKi46PO/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-14.jpg"
+      "asset": "media/photo-14.jpg",
+      "thumb": "media/web/photo-14-720.webp",
+      "full": "media/web/photo-14-2000.webp",
+      "w": 1600,
+      "h": 1080,
+      "tw": 720,
+      "th": 486
     },
     {
       "title": "0921_3.jpg",
       "id": "1FMl_BzptGVgqqwUMLN9HYNZbnBsrpuP7",
       "url": "https://drive.google.com/file/d/1FMl_BzptGVgqqwUMLN9HYNZbnBsrpuP7/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-15.jpg"
+      "asset": "media/photo-15.jpg",
+      "thumb": "media/web/photo-15-720.webp",
+      "full": "media/web/photo-15-2000.webp",
+      "w": 1200,
+      "h": 1600,
+      "tw": 540,
+      "th": 720
     },
     {
       "title": "DSCF0131.JPG",
       "id": "1q6W7u_Fj5gJpPMhZbs87v45rBuhXifrE",
       "url": "https://drive.google.com/file/d/1q6W7u_Fj5gJpPMhZbs87v45rBuhXifrE/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-16.jpg"
+      "asset": "media/photo-16.jpg",
+      "thumb": "media/web/photo-16-720.webp",
+      "full": "media/web/photo-16-2000.webp",
+      "w": 1600,
+      "h": 990,
+      "tw": 720,
+      "th": 446
     },
     {
       "title": "DSCF0321.JPG",
       "id": "1-46PB2VnWZkICPoSh-E-125oFGpTNxZD",
       "url": "https://drive.google.com/file/d/1-46PB2VnWZkICPoSh-E-125oFGpTNxZD/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-17.jpg"
+      "asset": "media/photo-17.jpg",
+      "thumb": "media/web/photo-17-720.webp",
+      "full": "media/web/photo-17-2000.webp",
+      "w": 1233,
+      "h": 1600,
+      "tw": 555,
+      "th": 720
     },
     {
       "title": "DSCF0023.JPG",
       "id": "1lY3RZjCix076M7VwiRnZC5OjDQR8toAt",
       "url": "https://drive.google.com/file/d/1lY3RZjCix076M7VwiRnZC5OjDQR8toAt/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-18.jpg"
+      "asset": "media/photo-18.jpg",
+      "thumb": "media/web/photo-18-720.webp",
+      "full": "media/web/photo-18-2000.webp",
+      "w": 1600,
+      "h": 752,
+      "tw": 720,
+      "th": 338
     },
     {
       "title": "DSCF0847.JPG",
       "id": "1EFsVC8KYwU5sCZzHkF2gNGJTZzeHXaiT",
       "url": "https://drive.google.com/file/d/1EFsVC8KYwU5sCZzHkF2gNGJTZzeHXaiT/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-19.jpg"
+      "asset": "media/photo-19.jpg",
+      "thumb": "media/web/photo-19-720.webp",
+      "full": "media/web/photo-19-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "DSCF0809.JPG",
       "id": "1ycHUVWQ8TtvQ3oME1Hd4DBpajzgsihMQ",
       "url": "https://drive.google.com/file/d/1ycHUVWQ8TtvQ3oME1Hd4DBpajzgsihMQ/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-20.jpg"
+      "asset": "media/photo-20.jpg",
+      "thumb": "media/web/photo-20-720.webp",
+      "full": "media/web/photo-20-2000.webp",
+      "w": 1600,
+      "h": 837,
+      "tw": 720,
+      "th": 377
     },
     {
       "title": "DSCF0760.JPG",
       "id": "1374jKXwSwS_bm-crTk6V28d-CSoqDBPM",
       "url": "https://drive.google.com/file/d/1374jKXwSwS_bm-crTk6V28d-CSoqDBPM/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-21.jpg"
+      "asset": "media/photo-21.jpg",
+      "thumb": "media/web/photo-21-720.webp",
+      "full": "media/web/photo-21-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "DSCF0615.JPG",
       "id": "1ZnI-cp9ksqT-PncxLvppY5BKeNSnkT1B",
       "url": "https://drive.google.com/file/d/1ZnI-cp9ksqT-PncxLvppY5BKeNSnkT1B/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-22.jpg"
+      "asset": "media/photo-22.jpg",
+      "thumb": "media/web/photo-22-720.webp",
+      "full": "media/web/photo-22-2000.webp",
+      "w": 874,
+      "h": 1600,
+      "tw": 393,
+      "th": 720
     },
     {
       "title": "DSCF0662.JPG",
       "id": "1ilgmdG5JFyNNud8-q88kfV4twh5K9T3J",
       "url": "https://drive.google.com/file/d/1ilgmdG5JFyNNud8-q88kfV4twh5K9T3J/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-23.jpg"
+      "asset": "media/photo-23.jpg",
+      "thumb": "media/web/photo-23-720.webp",
+      "full": "media/web/photo-23-2000.webp",
+      "w": 1600,
+      "h": 1001,
+      "tw": 720,
+      "th": 450
     },
     {
       "title": "DSCF0753.JPG",
       "id": "1RhsptWmWjYO76NTG9eiKZDkNbRcqHyBR",
       "url": "https://drive.google.com/file/d/1RhsptWmWjYO76NTG9eiKZDkNbRcqHyBR/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-24.jpg"
+      "asset": "media/photo-24.jpg",
+      "thumb": "media/web/photo-24-720.webp",
+      "full": "media/web/photo-24-2000.webp",
+      "w": 1600,
+      "h": 898,
+      "tw": 720,
+      "th": 404
     },
     {
       "title": "DSCF0841.JPG",
       "id": "1pXPaLrFq0tU1Z3CGekg92Z7z9YblXfPH",
       "url": "https://drive.google.com/file/d/1pXPaLrFq0tU1Z3CGekg92Z7z9YblXfPH/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-25.jpg"
+      "asset": "media/photo-25.jpg",
+      "thumb": "media/web/photo-25-720.webp",
+      "full": "media/web/photo-25-2000.webp",
+      "w": 1600,
+      "h": 973,
+      "tw": 720,
+      "th": 438
     },
     {
       "title": "DSCF0044.JPG",
       "id": "1AvFdgtILXgXh8cKSqRVk3CKDCFrNCpiZ",
       "url": "https://drive.google.com/file/d/1AvFdgtILXgXh8cKSqRVk3CKDCFrNCpiZ/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-26.jpg"
+      "asset": "media/photo-26.jpg",
+      "thumb": "media/web/photo-26-720.webp",
+      "full": "media/web/photo-26-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "DSCF0271.JPG",
       "id": "1VMVdjuED0NKTlGLnmGb0XlVLJkV__OAa",
       "url": "https://drive.google.com/file/d/1VMVdjuED0NKTlGLnmGb0XlVLJkV__OAa/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-27.jpg"
+      "asset": "media/photo-27.jpg",
+      "thumb": "media/web/photo-27-720.webp",
+      "full": "media/web/photo-27-2000.webp",
+      "w": 1600,
+      "h": 1207,
+      "tw": 720,
+      "th": 543
     },
     {
       "title": "DSCF0083.JPG",
       "id": "1oOtEi-XGPFY6vqlepUM7Cx4ChIAE0upx",
       "url": "https://drive.google.com/file/d/1oOtEi-XGPFY6vqlepUM7Cx4ChIAE0upx/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-28.jpg"
+      "asset": "media/photo-28.jpg",
+      "thumb": "media/web/photo-28-720.webp",
+      "full": "media/web/photo-28-2000.webp",
+      "w": 1600,
+      "h": 1039,
+      "tw": 720,
+      "th": 468
     },
     {
       "title": "DSCF0292.JPG",
       "id": "1rwA57ay3V9K0apwwxGsU7pJytSSTieyQ",
       "url": "https://drive.google.com/file/d/1rwA57ay3V9K0apwwxGsU7pJytSSTieyQ/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-29.jpg"
+      "asset": "media/photo-29.jpg",
+      "thumb": "media/web/photo-29-720.webp",
+      "full": "media/web/photo-29-2000.webp",
+      "w": 1600,
+      "h": 901,
+      "tw": 720,
+      "th": 405
     },
     {
       "title": "DSCF0139.JPG",
       "id": "1m53oEZHk-ocwXfoGEO0qWP_rFYTzB_V6",
       "url": "https://drive.google.com/file/d/1m53oEZHk-ocwXfoGEO0qWP_rFYTzB_V6/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-30.jpg"
+      "asset": "media/photo-30.jpg",
+      "thumb": "media/web/photo-30-720.webp",
+      "full": "media/web/photo-30-2000.webp",
+      "w": 901,
+      "h": 1600,
+      "tw": 405,
+      "th": 720
     },
     {
       "title": "DSCF4408.jpg",
       "id": "1aa4wmX5R8jYScq86_Y3oUmmE_OoHvQcN",
       "url": "https://drive.google.com/file/d/1aa4wmX5R8jYScq86_Y3oUmmE_OoHvQcN/view?usp=drivesdk",
       "type": "非体育摄影",
-      "asset": "media/photo-31.jpg"
+      "asset": "media/photo-31.jpg",
+      "thumb": "media/web/photo-31-720.webp",
+      "full": "media/web/photo-31-2000.webp",
+      "w": 1600,
+      "h": 1201,
+      "tw": 720,
+      "th": 540
     }
   ],
   "video": [
@@ -924,21 +1135,41 @@ window.portfolioWorks = {
       "id": "1KIwz_zP7RDhk33TJxbAnCJaYhotFw8OS",
       "url": "https://drive.google.com/file/d/1KIwz_zP7RDhk33TJxbAnCJaYhotFw8OS/view?usp=drivesdk",
       "asset": "media/video-1.mp4",
-      "poster": "media/poster-1.jpg"
+      "poster": "media/poster-1.jpg",
+      "posterWeb": "media/web/poster-1-960.webp",
+      "pw": 854,
+      "ph": 480
     },
     {
       "title": "杨舒予个人介绍视频.mp4",
       "id": "1dhal8wxCBv-LhIiTVfcoj4hjWWZSvSAp",
       "url": "https://drive.google.com/file/d/1dhal8wxCBv-LhIiTVfcoj4hjWWZSvSAp/view?usp=drivesdk",
       "asset": "media/video-2.mp4",
-      "poster": "media/poster-2.jpg"
+      "poster": "media/poster-2.jpg",
+      "posterWeb": "media/web/poster-2-960.webp",
+      "pw": 960,
+      "ph": 720
     },
     {
       "title": "抖音小视频.mp4",
       "id": "1YKxeJGRWmtuPZMgg5s-JzgsdWpOW6n9s",
       "url": "https://drive.google.com/file/d/1YKxeJGRWmtuPZMgg5s-JzgsdWpOW6n9s/view?usp=drivesdk",
       "asset": "media/video-3.mp4",
-      "poster": "media/poster-3.jpg"
+      "poster": "media/poster-3.jpg",
+      "posterWeb": "media/web/poster-3-960.webp",
+      "pw": 960,
+      "ph": 540
+    },
+    {
+      "title": "欧洲杯节目短视频.MP4",
+      "id": "1w5tUuACS_1ontMDLnOwSWTC0AOzq4Ex2",
+      "url": "https://drive.google.com/file/d/1w5tUuACS_1ontMDLnOwSWTC0AOzq4Ex2/view?usp=drivesdk",
+      "asset": "media/video-4.mp4",
+      "poster": "media/poster-4.jpg",
+      "vertical": true,
+      "posterWeb": "media/web/poster-4-960.webp",
+      "pw": 540,
+      "ph": 960
     }
   ]
 };

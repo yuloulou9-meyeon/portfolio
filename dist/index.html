@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="齐羚童的求职作品集，收录赛事内容策划、摄影、视频和 AI 应用探索。">
+<title>齐羚童个人作品集</title>
+<link rel="stylesheet" href="./style.css?v=local-docs">
+<script src="./works.js?v=local-docs" defer></script>
+<script src="./portfolio.js?v=local-docs" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到作品</a>
+<header class="masthead wrap">
+  <a class="signature" href="#top">齐羚童 <span>QI LINGTONG</span></a>
+  <nav aria-label="作品分类">
+    <a href="#planning">内容策划</a><a href="#photography">摄影创作</a><a href="#video">视频制作</a><a href="#ai">AI探索</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" id="top" aria-label="自我介绍">
+    <div class="hero-frame">
+      <img src="./media/photo-01.jpg" alt="身穿红色球衣的队员站在球场边" fetchpriority="high">
+      <span class="photo-credit">齐羚童摄影</span>
+      <div class="hero-copy">
+        <h1>齐羚童个人作品集</h1>
+      </div>
+    </div>
+  </section>
+  <section class="selected wrap" aria-labelledby="featured-heading">
+    <h2 id="featured-heading">精选作品</h2>
+    <div class="chapter-grid">
+      <a class="chapter" href="#planning">
+        <div class="chapter-art chapter-text-art chapter-editorial" aria-hidden="true"><span>赛 事 选 题</span></div>
+        <div class="chapter-label"><strong>内容策划</strong><small>直播串联单与采访提纲</small></div>
+      </a>
+      <a class="chapter" href="#photography">
+        <div class="chapter-art"><img src="./media/photo-08.jpg" alt="" loading="lazy"></div>
+        <div class="chapter-label"><strong>摄影创作</strong><small>体育现场与日常影像</small></div>
+      </a>
+      <a class="chapter" href="#video">
+        <div class="chapter-art"><img src="./media/poster-1.jpg" alt="" loading="lazy"></div>
+        <div class="chapter-label"><strong>视频制作</strong><small>赛事转播、人物与短视频</small></div>
+      </a>
+      <a class="chapter" href="#ai">
+        <div class="chapter-art chapter-text-art chapter-ai" aria-hidden="true"><span>AI / 原型</span></div>
+        <div class="chapter-label"><strong>AI探索</strong><small>应用原型与实践记录</small></div>
+      </a>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="planning" class="block" aria-labelledby="planning-heading">
+      <div class="heading"><p class="kicker">EDITORIAL</p><h2 id="planning-heading">内容策划</h2><p>在咪咕参与亚洲杯、欧洲杯和中超赛事内容策划。结合战术逻辑和观众兴趣，累计产出 100+ 个节目讨论话题，独立撰写 10+ 份直播串联单。</p></div>
+      <div id="planning-items" class="planning-list"></div>
+    </section>
+    <section id="photography" class="block" aria-labelledby="photography-heading">
+      <div class="heading"><p class="kicker">PHOTOGRAPHY</p><h2 id="photography-heading">摄影创作</h2><p>体育现场与日常观察。点击作品查看图片。</p></div>
+      <div class="filters" aria-label="摄影分类"><button type="button" data-filter="体育摄影" aria-pressed="true">体育摄影</button><button type="button" data-filter="非体育摄影" aria-pressed="false">非体育摄影</button></div>
+      <div id="photo-items" class="media-grid"></div>
+    </section>
+    <section id="video" class="block" aria-labelledby="video-heading">
+      <div class="heading"><p class="kicker">MOTION</p><h2 id="video-heading">视频制作</h2><p>赛事转播、人物介绍和短视频作品。</p></div>
+      <div id="video-items" class="media-grid"></div>
+    </section>
+    <section id="ai" class="block" aria-labelledby="ai-heading">
+      <div class="heading"><p class="kicker">PROTOTYPES</p><h2 id="ai-heading">AI探索</h2><p>从真实场景出发，记录原型做到了哪一步。</p></div>
+      <div class="ai-grid">
+        <article><h3>Football AI Analyst</h3><p>教练要从整场比赛里手动剪出战术片段。我做了一个本地工作台，支持导入视频、人工标注、检索和导出片段，并拿真实比赛录像验证场景。自动识别仍停留在实验阶段。</p></article>
+        <article><h3>OfferPilot</h3><p>尝试让 AI 通过对话梳理应届生经历，再根据岗位要求生成简历初稿。初步探索集中在如何追问出可验证的细节，以及如何避免把信息理解错。</p></article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><span>齐羚童 · 作品集</span><a href="#top">返回顶部</a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-head"><h2 id="viewer-title"></h2><form method="dialog"><button type="submit" aria-label="关闭预览">关闭</button></form></div>
+  <div id="viewer-content"></div>
+  <p class="viewer-note"><a id="source" target="_blank" rel="noopener noreferrer">在 Google Drive 打开原件</a><span id="viewer-note"></span></p>
+</dialog>
+</body>
+</html>
